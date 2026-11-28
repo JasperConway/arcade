@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ArcadeTheme" parent="android:Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:colorBackground">@color/bg</item>
+    </style>
+    <style name="ArcadeTheme.Full">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+    <color name="bg">#FF141B2D</color>
+</resources>

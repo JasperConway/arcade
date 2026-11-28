@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.jasper.arcade'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.jasper.arcade"
+        // Galaxy Fame GT-S6810P runs Android 4.1.2 (API 16).
+        minSdk 16
+        targetSdk 22
+        versionCode 1
+        versionName "1.0"
+        vectorDrawables.generatedDensities = ['mdpi', 'hdpi', 'xhdpi']
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+dependencies {
+    // Modern TLS for Android 4.1, so the app can reach GitHub to update itself.
+    implementation 'org.conscrypt:conscrypt-android:2.5.2'
+}
